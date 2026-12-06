@@ -1,81 +1,95 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Liu%20MingZhi&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Android%20Developer%20%7C%20Tech%20Blogger&descAlignY=55" />
-</p>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334155,100:6366F1&height=220&section=header&text=XichenX&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Building%20useful%20things%20with%20code&descAlignY=60&descSize=18" width="100%" alt="XichenX — Building useful things with code" />
 
-<h1 align="center">👋 Hi, I'm Liu MingZhi</h1>
-<p align="center">
-  <em>🟣 Android Developer • 🌈 Full‑Stack Enthusiast • 📚 Tech Blogger</em>
-</p>
+# Hi, I'm Xichen 👋
 
----
+**Full-Stack Engineer · Open-Source Developer · AI Explorer**
 
-## 🚀 About Me
-<p align="center">
-  🎓 University Student in Hunan • 💻 Passionate about creating beautiful apps and writing<br/>
-  🛠️ Currently exploring Android, Full‑Stack & networking fundamentals • Always learning 🔄  
-</p>
+I build software across mobile and web, enjoy turning ideas into practical products, and contribute to open-source projects.
+
+[![GitHub](https://img.shields.io/badge/GitHub-XichenX-181717?style=flat&logo=github)](https://github.com/xichenx)
+[![Blog](https://img.shields.io/badge/Blog-liumingzhi.cn-0F766E?style=flat&logo=hashnode&logoColor=white)](https://blog.liumingzhi.cn)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:xichen.dev@gmail.com)
+
+</div>
 
 ---
 
-## 📊 GitHub Stats & Activity
+## About Me
 
-<p align="center">
-  <!-- 动态贡献图（需开启 Activity Graph 服务） -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=XichenX&theme=dracula" alt="Github Activity Graph" width="100%" />
+- 💻 Full-stack engineer with a strong focus on **Android and cross-platform development**.
+- 🧩 Interested in software architecture, developer experience, and building products from the ground up.
+- 🤖 Exploring **AI agents, LLM applications, and on-device AI**.
+- 🌍 Curious about **geospatial technology, remote sensing, and GeoAI**.
+- ✨ I value thoughtful engineering, useful tools, and open collaboration.
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Morainet/mcos">MCOS</a></h3>
+      <p>An open-source Android task agent powered by an embeddable secure runtime.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AI-Agent-6366F1?style=flat" />
+        <img src="https://img.shields.io/badge/Android-Kotlin-3DDC84?style=flat&logo=android&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/xichenx/hexo-theme-morii">Hexo Theme Morii</a></h3>
+      <p>A customizable, card-based Hexo theme for technical writing and personal blogs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Hexo-0E8345?style=flat&logo=hexo&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,typescript,javascript,python,cpp,rust" alt="Kotlin, Java, TypeScript, JavaScript, Python, C++, Rust" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=xichenx&show_icons=true&theme=synthwave" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xichenx&layout=compact&theme=synthwave" alt="Top Languages" width="49%" />
+**Frameworks & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=android,react,nodejs,spring,tauri" alt="Android, React, Node.js, Spring, Tauri" />
 </p>
 
+**Tools & Infrastructure**
 
-## Visists 
-<p align="center">
-  <img src="https://api.moedog.org/count/@XichenX.readme" alt="Profile Views" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,idea,androidstudio,vscode" alt="Git, GitHub, Docker, Linux, IntelliJ IDEA, Android Studio, VS Code" />
 </p>
 
+## Currently Exploring
 
+- **AI Engineering** — agent runtimes, tool calling, MCP, and practical LLM applications.
+- **Cross-Platform Engineering** — Kotlin Multiplatform and native platform experiences.
+- **GeoAI** — geospatial data processing, remote sensing, and AI-powered spatial analysis.
 
+## GitHub Activity
 
-## 🛠️ Skills
+<div align="center">
 
-### 💻 Languages & Frameworks
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=xichenx&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xichenx&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used languages" />
 
-### 🛠️ Tools & Platforms
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xichenx&theme=github-compact&hide_border=true" width="100%" alt="GitHub contribution activity" />
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/xichenx">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:xichen.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://blog.liumingzhi.cn">
-    <img src="https://img.shields.io/badge/Blog-FF5722?style=flat&logo=blogger&logoColor=white" alt="Blog" />
-  </a>
-</p>
+**Build with curiosity. Ship with purpose. Share what you learn.**
 
----
+<sub>Thanks for stopping by!</sub>
 
-<p align="center">
-  🎉 Thanks for visiting my profile — Stay Colorful & Keep Building! 🌈
-</p>
+</div>
