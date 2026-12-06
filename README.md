@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334155,100:6366F1&height=220&section=header&text=XichenX&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Building%20useful%20things%20with%20code&descAlignY=60&descSize=18" width="100%" alt="XichenX — Building useful things with code" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334155,100:6366F1&height=220&section=header&text=MingZhi%20Liu&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Building%20useful%20things%20with%20code&descAlignY=60&descSize=18" width="100%" alt="MingZhi Liu — Building useful things with code" />
 
-# Hi, I'm Xichen 👋
+# Hi, I'm MingZhi (Xichen) 👋
 
 **Full-Stack Engineer · Open-Source Developer · AI Explorer**
 
-I build software across mobile and web, enjoy turning ideas into practical products, and contribute to open-source projects.
+Known online as Xichen, I build software across mobile and web, turn ideas into practical products, and contribute to open-source projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-XichenX-181717?style=flat&logo=github)](https://github.com/xichenx)
 [![Blog](https://img.shields.io/badge/Blog-liumingzhi.cn-0F766E?style=flat&logo=hashnode&logoColor=white)](https://blog.liumingzhi.cn)
