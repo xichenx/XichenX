@@ -24,6 +24,15 @@ Known online as Xichen, I build software across mobile and web, turn ideas into 
 - 🌍 Curious about **geospatial technology, remote sensing, and GeoAI**.
 - ✨ I value thoughtful engineering, useful tools, and open collaboration.
 
+## Open Source
+
+I build and maintain open-source projects through **[Morainet](https://github.com/Morainet)**, an independent technology collective focused on practical software and reusable infrastructure.
+
+Our work spans **AI agents, mobile and cross-platform development, developer tools, and geospatial technology**. The goal is to build useful things, share what we learn, and grow projects through open collaboration.
+
+[![Morainet](https://img.shields.io/badge/GitHub-Morainet-181717?style=flat&logo=github)](https://github.com/Morainet)
+[![Organization](https://img.shields.io/badge/Explore-Our%20Projects-6366F1?style=flat)](https://github.com/orgs/Morainet/repositories)
+
 ## Featured Projects
 
 <table>
