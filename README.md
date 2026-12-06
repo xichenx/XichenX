@@ -57,8 +57,8 @@ I build software across mobile and web, enjoy turning ideas into practical produ
 
 **Frameworks & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=android,react,nodejs,spring,tauri" alt="Android, React, Node.js, Spring, Tauri" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,spring,tauri" alt="Android Studio, React, Node.js, Spring, Tauri" />
 </p>
 
 **Tools & Infrastructure**
