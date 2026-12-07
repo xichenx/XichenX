@@ -87,7 +87,7 @@ Our work spans **AI agents, mobile and cross-platform development, developer too
 <div align="center">
 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=xichenx&show_icons=true&hide_border=true&theme=transparent&rank_icon=default" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xichenx&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used languages" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xichenx&layout=compact&hide_border=true&theme=transparent&exclude_repo=xichenx.github.io%2CSchoolShop" height="165" alt="Most used languages" />
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xichenx&theme=github-compact&hide_border=true" width="100%" alt="GitHub contribution activity" />
 
